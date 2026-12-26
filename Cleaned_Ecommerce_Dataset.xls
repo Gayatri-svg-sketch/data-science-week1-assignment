@@ -1,0 +1,101 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City or Region
+ORD1001,CUST116,Bluetooth Speaker,Electronics,1.0,1499.0,1499,2026-05-21,CREDIT CARD,Shipped,Kolhapur
+ORD1002,CUST138,Bluetooth Speaker,Electronics,5.0,1499.0,7495,2026-02-14,CASH,Delivered,Pune
+ORD1003,CUST133,Bluetooth Speaker,Electronics,2.0,1499.0,2998,2026-04-30,NET BANKING,Delivered,Aurangabad
+ORD1004,CUST115,Water Bottle,Home & Kitchen,5.0,299.0,1495,2026-08-03,CASH,Pending,Thane
+ORD1005,Unknown,Wireless Mouse,Electronics,2.0,599.0,1198,2026-08-05,DEBIT CARD,Shipped,Mumbai
+ORD1006,CUST125,USB Cable,Electronics,1.0,199.0,199,2026-02-17,UPI,Pending,Thane
+ORD1007,CUST103,USB Cable,Electronics,5.0,199.0,995,2026-05-16,CASH,Delivered,Nagpur
+ORD1008,CUST141,Bluetooth Speaker,Electronics,5.0,1499.0,7495,2026-05-31,NET BANKING,Pending,Aurangabad
+ORD1009,CUST143,Water Bottle,Home & Kitchen,1.0,299.0,299,2026-01-24,CREDIT CARD,Pending,Pune
+ORD1010,CUST118,Water Bottle,Home & Kitchen,,299.0,299,2026-07-14,CASH,Pending,Mumbai
+ORD1011,CUST143,USB Cable,Electronics,3.0,199.0,597,2026-04-18,DEBIT CARD,Delivered,Aurangabad
+ORD1012,CUST111,Notebook,Stationery,5.0,80.0,400,2026-05-06,CASH,Cancelled,Nashik
+ORD1013,CUST104,T-Shirt,Fashion,2.0,499.0,998,2026-06-16,CREDIT CARD,Delivered,Thane
+ORD1014,CUST105,Unknown,Electronics,4.0,199.0,796,2026-05-18,CREDIT CARD,Pending,Mumbai
+ORD1015,CUST130,Pen Set,Stationery,4.0,150.0,600,2026-11-26,CREDIT CARD,Pending,Mumbai
+ORD1016,CUST117,Water Bottle,Home & Kitchen,5.0,299.0,1495,2026-10-03,NET BANKING,Cancelled,Aurangabad
+ORD1017,CUST109,Desk Lamp,Home & Kitchen,3.0,749.0,2247,2026-04-23,NET BANKING,Cancelled,Pune
+ORD1018,CUST141,Wireless Mouse,Electronics,1.0,599.0,599,2026-03-20,CREDIT CARD,Cancelled,Aurangabad
+ORD1019,CUST139,Bluetooth Speaker,Electronics,4.0,1499.0,5996,2026-07-15,CASH,Pending,Aurangabad
+ORD1020,CUST118,Wireless Mouse,Electronics,1.0,599.0,599,2026-10-02,DEBIT CARD,Delivered,Nashik
+ORD1021,CUST101,Desk Lamp,Home & Kitchen,2.0,749.0,1498,2026-08-21,DEBIT CARD,Shipped,Aurangabad
+ORD1022,CUST133,Bluetooth Speaker,Electronics,3.0,,4497,2026-11-24,NET BANKING,Shipped,Mumbai
+ORD1023,CUST134,USB Cable,Electronics,2.0,199.0,398,2026-10-04,UPI,Pending,Nagpur
+ORD1024,CUST120,Wireless Mouse,Electronics,1.0,599.0,599,2026-07-05,CREDIT CARD,Delivered,Mumbai
+ORD1025,CUST132,Headphones,Electronics,1.0,1999.0,1999,2026-02-13,UPI,Shipped,Mumbai
+ORD1026,CUST117,Pen Set,Stationery,5.0,150.0,750,2026-03-26,NET BANKING,Cancelled,Mumbai
+ORD1027,CUST126,T-Shirt,Fashion,2.0,499.0,998,2026-06-09,DEBIT CARD,Cancelled,Aurangabad
+ORD1028,CUST115,Pen Set,Stationery,1.0,150.0,150,2026-05-07,Unknown,Pending,Pune
+ORD1029,CUST138,Headphones,Electronics,5.0,1999.0,9995,2026-04-28,CREDIT CARD,Delivered,Pune
+ORD1030,CUST103,Wireless Mouse,Electronics,2.0,599.0,1198,2026-02-04,DEBIT CARD,Delivered,Aurangabad
+ORD1031,CUST114,Water Bottle,Home & Kitchen,3.0,299.0,897,2026-09-06,NET BANKING,Shipped,Kolhapur
+ORD1032,CUST116,Headphones,Electronics,5.0,1999.0,9995,2026-08-31,CASH,Cancelled,Mumbai
+ORD1033,CUST123,Bluetooth Speaker,Electronics,1.0,1499.0,1499,2026-08-09,CASH,Cancelled,Nagpur
+ORD1034,CUST126,Wireless Mouse,Electronics,1.0,599.0,599,,DEBIT CARD,Delivered,Mumbai
+ORD1035,CUST129,Water Bottle,Home & Kitchen,2.0,299.0,598,2026-10-02,CREDIT CARD,Cancelled,Mumbai
+ORD1036,CUST105,Backpack,Fashion,4.0,999.0,3996,2026-05-08,CASH,Delivered,Pune
+ORD1037,CUST116,T-Shirt,Fashion,1.0,499.0,499,2026-02-17,CREDIT CARD,Cancelled,Nagpur
+ORD1038,CUST104,Pen Set,Stationery,2.0,150.0,300,2026-07-25,CREDIT CARD,Cancelled,Pune
+ORD1039,CUST119,Desk Lamp,Home & Kitchen,3.0,749.0,2247,2026-08-21,CASH,Cancelled,Unknown
+ORD1040,CUST104,Water Bottle,Home & Kitchen,3.0,299.0,897,2026-04-22,NET BANKING,Delivered,Kolhapur
+ORD1041,CUST138,USB Cable,Electronics,1.0,199.0,199,2026-01-26,CASH,Shipped,Pune
+ORD1042,CUST105,T-Shirt,Fashion,1.0,499.0,499,2026-04-06,NET BANKING,Delivered,Kolhapur
+ORD1043,CUST137,Water Bottle,Home & Kitchen,4.0,299.0,1196,2026-03-03,CREDIT CARD,Delivered,Aurangabad
+ORD1044,CUST137,Bluetooth Speaker,Electronics,4.0,1499.0,5996,2026-10-26,NET BANKING,Pending,Nashik
+ORD1045,CUST117,Water Bottle,Home & Kitchen,3.0,299.0,897,2026-05-03,CASH,Shipped,Kolhapur
+ORD1046,CUST105,Backpack,Fashion,4.0,999.0,3996,2026-06-11,UPI,Cancelled,Aurangabad
+ORD1047,CUST135,Headphones,Electronics,1.0,1999.0,1999,2026-02-07,CREDIT CARD,Pending,Mumbai
+ORD1048,CUST124,USB Cable,Electronics,1.0,199.0,199,2026-05-06,DEBIT CARD,Shipped,Nagpur
+ORD1049,CUST142,T-Shirt,Fashion,3.0,499.0,1497,2026-11-10,NET BANKING,Delivered,Kolhapur
+ORD1050,CUST109,T-Shirt,Fashion,3.0,499.0,1497,2026-02-23,DEBIT CARD,Delivered,Pune
+ORD1051,CUST119,T-Shirt,Fashion,2.0,499.0,998,2026-05-20,NET BANKING,Shipped,Kolhapur
+ORD1052,CUST117,USB Cable,Electronics,2.0,199.0,398,2026-11-21,NET BANKING,Cancelled,Nashik
+ORD1053,CUST128,Wireless Mouse,Electronics,1.0,599.0,599,2026-11-21,DEBIT CARD,Delivered,Pune
+ORD1054,CUST117,USB Cable,Electronics,2.0,199.0,398,2026-11-23,CREDIT CARD,Cancelled,Aurangabad
+ORD1055,CUST108,Desk Lamp,Home & Kitchen,5.0,749.0,3745,2026-01-05,UPI,Shipped,Aurangabad
+ORD1056,CUST136,Wireless Mouse,Electronics,3.0,599.0,1797,2026-10-26,UPI,Cancelled,Mumbai
+ORD1057,CUST103,Wireless Mouse,Electronics,3.0,599.0,1797,2026-07-06,DEBIT CARD,Shipped,Kolhapur
+ORD1058,CUST136,Water Bottle,Home & Kitchen,1.0,299.0,299,2026-07-01,CASH,Shipped,Mumbai
+ORD1059,CUST102,Notebook,Stationery,2.0,80.0,160,2026-07-31,CREDIT CARD,Pending,Thane
+ORD1060,CUST111,Desk Lamp,Home & Kitchen,2.0,749.0,1498,2026-05-17,UPI,Cancelled,Thane
+ORD1061,CUST113,Wireless Mouse,Electronics,4.0,599.0,2396,2026-04-24,CASH,Pending,Nashik
+ORD1062,CUST143,Water Bottle,Home & Kitchen,2.0,299.0,598,2026-01-13,CREDIT CARD,Cancelled,Nashik
+ORD1063,CUST123,Backpack,Fashion,1.0,999.0,999,2026-05-23,NET BANKING,Unknown,Kolhapur
+ORD1064,CUST108,T-Shirt,Fashion,3.0,499.0,1497,2026-01-15,DEBIT CARD,Shipped,Aurangabad
+ORD1065,CUST139,Backpack,Fashion,1.0,999.0,999,2026-02-25,CASH,Pending,Kolhapur
+ORD1066,CUST133,USB Cable,Electronics,4.0,199.0,796,2026-11-07,UPI,Cancelled,Aurangabad
+ORD1067,CUST128,Water Bottle,Home & Kitchen,3.0,299.0,897,2026-01-23,UPI,Shipped,Nashik
+ORD1068,CUST140,Desk Lamp,Home & Kitchen,1.0,749.0,749,2026-06-19,DEBIT CARD,Delivered,Kolhapur
+ORD1069,CUST143,Backpack,Fashion,5.0,999.0,4995,2026-06-08,CASH,Pending,Nagpur
+ORD1070,CUST113,Backpack,Fashion,5.0,999.0,4995,2026-03-07,CASH,Cancelled,Kolhapur
+ORD1071,CUST120,Notebook,Stationery,5.0,80.0,400,2026-10-19,CASH,In Transit,Nashik
+ORD1072,CUST138,Backpack,Fashion,2.0,999.0,1998,2026-08-09,NET BANKING,Pending,Nagpur
+ORD1073,CUST133,Pen Set,Stationery,4.0,150.0,600,2026-04-20,CASH,Shipped,Kolhapur
+ORD1074,CUST143,Bluetooth Speaker,Electronics,3.0,1499.0,4497,2026-09-21,NET BANKING,Pending,Pune
+ORD1075,CUST113,Water Bottle,Home & Kitchen,3.0,299.0,897,2026-04-26,CREDIT CARD,Delivered,Pune
+ORD1076,CUST105,Water Bottle,Home & Kitchen,4.0,299.0,1196,2026-11-09,CASH,Cancelled,Kolhapur
+ORD1077,CUST132,Headphones,Electronics,2.0,1999.0,3998,2026-07-16,CASH,Shipped,Mumbai
+ORD1078,CUST115,Wireless Mouse,Electronics,1.0,599.0,599,2026-08-06,CREDIT CARD,Cancelled,Pune
+ORD1079,CUST130,T-Shirt,Fashion,2.0,499.0,998,2026-03-04,CREDIT CARD,Cancelled,Kolhapur
+ORD1080,CUST121,T-Shirt,Fashion,5.0,499.0,2495,2026-11-01,CASH,Cancelled,Thane
+ORD1081,CUST131,T-Shirt,Fashion,4.0,499.0,1996,2026-03-23,CASH,Pending,Thane
+ORD1082,CUST132,Water Bottle,Home & Kitchen,3.0,299.0,897,,CREDIT CARD,Pending,Nagpur
+ORD1083,CUST118,Bluetooth Speaker,Electronics,3.0,1499.0,4497,2026-05-01,DEBIT CARD,Pending,Aurangabad
+ORD1084,CUST115,Bluetooth Speaker,Electronics,2.0,1499.0,2998,2026-03-19,CASH,Shipped,Kolhapur
+ORD1085,CUST127,Water Bottle,Home & Kitchen,1.0,299.0,299,2026-08-01,DEBIT CARD,Cancelled,Nagpur
+ORD1086,CUST125,Wireless Mouse,Electronics,2.0,599.0,1198,2026-08-04,NET BANKING,Delivered,Thane
+ORD1087,CUST101,Headphones,Electronics,4.0,1999.0,7996,2026-09-02,DEBIT CARD,Pending,Thane
+ORD1088,CUST135,Desk Lamp,Home & Kitchen,4.0,749.0,2996,2026-10-03,NET BANKING,Shipped,Nagpur
+ORD1089,CUST132,Water Bottle,Home & Kitchen,,299.0,897,2026-08-12,UPI,Cancelled,Nashik
+ORD1090,CUST109,Desk Lamp,Home & Kitchen,2.0,749.0,1498,2026-08-28,NET BANKING,Delivered,Nagpur
+ORD1091,CUST106,Headphones,Electronics,5.0,1999.0,9995,2026-01-14,CASH,Shipped,Thane
+ORD1092,CUST117,Pen Set,Stationery,2.0,150.0,300,2026-01-26,CASH,Pending,Mumbai
+ORD1093,CUST125,Pen Set,Stationery,3.0,150.0,450,2026-06-22,DEBIT CARD,Cancelled,Nashik
+ORD1094,CUST135,Bluetooth Speaker,Electronics,4.0,1499.0,5996,2026-01-10,UPI,Pending,Mumbai
+ORD1095,CUST116,Bluetooth Speaker,Electronics,1.0,1499.0,1499,2026-01-16,CREDIT CARD,Delivered,Aurangabad
+ORD1096,CUST131,Notebook,Stationery,2.0,80.0,160,2026-03-06,UPI,Shipped,Nagpur
+ORD1097,CUST139,Backpack,Fashion,3.0,999.0,2997,2026-03-27,NET BANKING,Delivered,Thane
+ORD1098,CUST138,Notebook,Stationery,3.0,80.0,240,2026-02-25,UPI,Pending,Aurangabad
+ORD1099,CUST105,Desk Lamp,Home & Kitchen,4.0,749.0,2996,2026-04-12,NET BANKING,Shipped,Pune
+ORD1100,CUST137,Backpack,Fashion,5.0,999.0,4995,2026-03-03,UPI,Pending,Aurangabad
